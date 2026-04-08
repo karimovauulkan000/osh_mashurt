@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Osh Bus - Маршруттук таксилер</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Osh Bus</h1>
+        <select id="routeSelect">
+            <option value="">Маршрутту тандаңыз...</option>
+            <option value="101">№101 (Ак-Тилек - ХБК)</option>
+            <option value="105">№105 (Аэропорт - Төлөйкөн)</option>
+        </select>
+    </header>
+
+    <div id="map"></div>
+
+    <div id="info-panel">
+        <h3>График:</h3>
+        <p id="schedule">Маршрут тандала элек</p>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

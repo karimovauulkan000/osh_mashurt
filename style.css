@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+header {
+    background: #2c3e50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+#routeSelect {
+    width: 90%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+#map {
+    flex-grow: 1; /* Карта экрандын калган бөлүгүн ээлейт */
+    width: 100%;
+}
+
+#info-panel {
+    background: white;
+    padding: 15px;
+    border-top: 2px solid #ddd;
+    height: 150px;
+}
